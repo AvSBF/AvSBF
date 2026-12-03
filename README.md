@@ -1,0 +1,19 @@
+# Anvar Salakhov · AvSBF
+
+Game and app developer. Unity, Godot, Flutter. C#, GDScript, Python.
+
+- 4+ years in development, 100+ shipped projects: hyper-casual and casual games, utilities, mobile apps.
+- Full cycle: prototype → gameplay → UI → SDK integrations → store release.
+- Remote, fluent English.
+
+## Play
+
+- [Layer Defence](https://avsbf.itch.io/layer-defence) — pixel-art roguelike arena, Godot 4, browser build.
+- [Nerdy Papers](https://avsbf.itch.io/nerdy-papers) — paper-sorting arcade prototype with buff/debuff cards.
+- [Flying Camera Talks Peeking](https://avsbf.itch.io/flying-camera-talks-peeking) — short atmospheric code-hunt.
+
+## Stack
+
+Unity · Godot · Flutter · C# · Python · Git
+
+Contact: Telegram [@iamnotavs](https://t.me/iamnotavs)
