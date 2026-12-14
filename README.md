@@ -12,6 +12,10 @@ Game and app developer. Unity, Godot, Flutter. C#, GDScript, Python.
 - [Nerdy Papers](https://avsbf.itch.io/nerdy-papers) — paper-sorting arcade prototype with buff/debuff cards.
 - [Flying Camera Talks Peeking](https://avsbf.itch.io/flying-camera-talks-peeking) — short atmospheric code-hunt.
 
+## Playable Ads
+
+- [Garden Merge](https://github.com/AvSBF/playable-garden-merge) — portrait merge playable ad built from a fictional brief. [Live demo](https://avsbf.github.io/playable-garden-merge/)
+
 ## Stack
 
 Unity · Godot · Flutter · C# · Python · Git
