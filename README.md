@@ -17,7 +17,7 @@ Game and app developer. Unity, Godot, Flutter. C#, GDScript, Python.
 - [Zero Rush Point](https://github.com/AvSBF/hyper-casual-ducky) — 3D hyper-casual survival prototype, Godot 4. [Play live](https://avsbf.github.io/hyper-casual-ducky/)
 ## Playable Ads
 
-- [Garden Merge](https://github.com/AvSBF/playable-garden-merge) — portrait merge playable ad built from a fictional brief. [Live demo](https://avsbf.github.io/playable-garden-merge/)
+- [Garden Merge](https://github.com/AvSBF/playable-garden-merge) — portrait merge playable ad built from a fictional brief. [Live demo](https://avsbf.github.io/playable-garden-merge/) · [Gameplay video](https://github.com/AvSBF/playable-garden-merge/blob/main/demo/garden-merge-gameplay.mp4)
 
 ## Stack
 
