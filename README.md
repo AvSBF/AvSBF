@@ -18,6 +18,7 @@ Game and app developer. Unity, Godot, Flutter. C#, GDScript, Python.
 ## Playable Ads
 
 - [Garden Merge](https://github.com/AvSBF/playable-garden-merge) — portrait merge playable ad built from a fictional brief. [Live demo](https://avsbf.github.io/playable-garden-merge/) · [Gameplay video](https://github.com/AvSBF/playable-garden-merge/blob/main/demo/garden-merge-gameplay.mp4)
+- [Sling Chef](https://github.com/AvSBF/playable-sling-chef) — landscape slingshot playable ad for ironSource/LevelPlay, fictional brief. [Live demo](https://avsbf.github.io/playable-sling-chef/) · [Gameplay video](https://github.com/AvSBF/playable-sling-chef/blob/main/demo/sling-chef-gameplay.mp4)
 
 ## Stack
 
